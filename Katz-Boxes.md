@@ -56,4 +56,4 @@ Katz Boxes(Requirements):
 55. Class 4 Admin Zone: Mystic Class 315
 56. Class 4 Admin Zone: Armored Class 375
 57. Class 4 Admin Zone: Superdomain 450  
-(Original by Samurai Gamers. updated names by Joshwoo70)
+(Original by [Samurai gamers](https://samurai-gamers.com/tales-of-berseria/katz-boxes-locations/) )

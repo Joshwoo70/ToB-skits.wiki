@@ -8,9 +8,9 @@ Katz Boxes(Requirements):
 7. Zexon Harbour 75
 8. Dannan Highway 95
 9. Logress 95
-10. Gallies Lake Road 75
+10. Galles Lake Road 75
 11. Imperial Capital Underground 65
-12.  Loegress Palace 65
+12. Loegress Palace 65
 13. Saviour’s Throne 80
 14. Evorock Ruins 80
 15. Brigette Canyon 70

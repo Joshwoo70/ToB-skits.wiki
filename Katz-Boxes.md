@@ -10,14 +10,14 @@ Katz Boxes(Requirements):
 9. Logress 95
 10. Gallies Lake Road 75
 11. Imperial Capital Underground 65
-12.  Loegress Palace 65
+12. Loegress Palace 65
 13. Saviour’s Throne 80
 14. Evorock Ruins 80
 15. Brigette Canyon 70
 16. Vesta Tunnels 100
 17. Cadnix Harbour 110
-18. Lennyed 125
-19. Wargs Forest 115
+18. Reneed 125
+19. Warg Forest 115
 20. Norg Wetlands 145
 21. Brunack Plateau 145
 22. Lowleine 145
@@ -34,7 +34,7 @@ Katz Boxes(Requirements):
 33. Fordis Historic Ruins 320
 34. Tarieshin 250
 35. Pranaha Lakeside Bluffs 245
-36. Morgana Forest250
+36. Morgana Forest 250
 37. Abal 250
 38. Calm Forest 250
 39. Lionel Island Warf 275

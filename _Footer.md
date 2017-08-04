@@ -1,1 +1,1 @@
-(Original by Samurai Gamers. updated names by Various others)
+Articles are adapted, revised and updated by the wiki users. Source can be found above.

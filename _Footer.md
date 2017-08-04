@@ -1,1 +1,1 @@
-(Original by Samurai Gamers. updated names by Joshwoo70)
+(Original by Samurai Gamers. updated names by Various others)

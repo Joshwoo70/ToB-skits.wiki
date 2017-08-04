@@ -35,32 +35,208 @@ His **Soul Break**, **Divide Pain** generates a magical field that reduces the
 ## Artes
 
 *Ohh boy... i still haven't done it JUUST yet...*  
-| Bright Shade         	| Void  	| Stun (100)         	| Fiend      	| 250  	| 2 	| 1.43 	| 16 	| default 	| - 	|
-|----------------------	|-------	|--------------------	|------------	|------	|---	|------	|----	|---------	|---	|
-| シェイドブライト     	|       	|                    	|            	|      	|   	|      	|    	|         	|   	|
-| Shade Bright         	|       	|                    	|            	|      	|   	|      	|    	|         	|   	|
-| Geostigma            	| Wind  	| HP Drain (32)      	| Apodous    	| 310  	| 3 	| 1.43 	| 18 	| 13      	| - 	|
-| ジルクラッカー       	|       	|                    	|            	|      	|   	|      	|    	|         	|   	|
-| Gill Cracker         	|       	|                    	|            	|      	|   	|      	|    	|         	|   	|
-| Pyrogenic   Ring     	| Water 	| Steal P.ATK (100%) 	| Armored    	| 360  	| 1 	| 1    	| 20 	| 17      	| - 	|
-| ヒートレッド         	| Fire  	| Stun (45)          	|            	|      	|   	|      	|    	|         	|   	|
-| Heat Red             	|       	|                    	|            	|      	|   	|      	|    	|         	|   	|
-| Kaleidos   Ray       	| Fire  	| Steal A.ATK (100%) 	| Demihuman  	| 490  	| 6 	| 2.67 	| 28 	| 19      	| - 	|
-| カレイドイグニス     	| Void  	| Stun (60)          	|            	|      	|   	|      	|    	|         	|   	|
-| Kaleido Ignis        	|       	| Float              	|            	|      	|   	|      	|    	|         	|   	|
-| Void   Mire          	| Earth 	| Steal P.DEF (100%) 	| Crustacean 	| 450  	| 5 	| 3.17 	| 30 	| 24      	| - 	|
-| ヴォイドラグーン     	| Void  	| Stun (60)          	|            	|      	|   	|      	|    	|         	|   	|
-| Void Lagoon          	|       	| Float              	|            	|      	|   	|      	|    	|         	|   	|
-| Blessed   Drops      	| Water 	| Steal A.DEF (100%) 	| Fiend      	| 560  	| 4 	| 2.33 	| 32 	| 32      	| - 	|
-| セイントバブル       	| Void  	| Stun (60)          	|            	|      	|   	|      	|    	|         	|   	|
-| Saint Bubble         	|       	| Float              	|            	|      	|   	|      	|    	|         	|   	|
-| Dark   Fangs         	| Wind  	| Steal Focus (100%) 	| Winged     	| 680  	| 6 	| 3.17 	| 34 	| 40      	| - 	|
-| ダークネスファング   	| Void  	| Stun (60)          	|            	|      	|   	|      	|    	|         	|   	|
-| Darkness Fang        	|       	| Float              	|            	|      	|   	|      	|    	|         	|   	|
-| Divine   Saber       	| Void  	| Paralysis (13%)    	| Undead     	| 1010 	| 8 	| 5.5  	| 44 	| 50      	| - 	|
-| ディバインセイバー   	| Float 	|                    	|            	|      	|   	|      	|    	|         	|   	|
-| Insubstantiality     	| Void  	| SG Recovery (25%)  	| -          	| 1250 	| 2 	| 4.5  	| 52 	| 56      	| - 	|
-| インサブステンシャル 	| Float 	|                    	|            	|      	|   	|      	|    	|         	|   	|
-| Insubstantial        	|       	|                    	|            	|      	|   	|      	|    	|         	|   	|
 
-(Originally by [Samurai Gamers](https://samurai-gamers.com/tales-of-berseria/laphicet/) )
+<details> 
+  <summary>Malak Artes:</summary>
+   <p><table style="undefined;table-layout: fixed; width: 1189px">
+<colgroup>
+<col style="width: 331px">
+<col style="width: 78px">
+<col style="width: 231px">
+<col style="width: 89px">
+<col style="width: 44px">
+<col style="width: 56px">
+<col style="width: 77px">
+<col style="width: 82px">
+<col style="width: 55px">
+<col style="width: 146px">
+</colgroup>
+  <tr>
+    <th>Arte Name</th>
+    <th>Elemental Attributes</th>
+    <th>Additional Effects</th>
+    <th>Enemy Race</th>
+    <th>Base Power</th>
+    <th>Max Hits</th>
+    <th>Casting Time (seconds)</th>
+    <th>SG Cost</th>
+    <th>Level</th>
+    <th>Notes</th>
+  </tr>
+  <tr>
+    <td>Bright Shade<br>シェイドブライト</td>
+    <td>Void</td>
+    <td>Stun (100)</td>
+    <td>Fiend</td>
+    <td>250</td>
+    <td>2</td>
+    <td>1.43</td>
+    <td>16</td>
+    <td>default</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Geostigma<br>ジルクラッカー</td>
+    <td>Wind</td>
+    <td>HP Drain (32)</td>
+    <td>Apodous</td>
+    <td>310</td>
+    <td>3</td>
+    <td>1.43</td>
+    <td>18</td>
+    <td>13</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Pyrogenic Ring<br>ヒートレッド</td>
+    <td>WaterFire</td>
+    <td>Steal P.ATK (100%)<br>Stun (45)<br></td>
+    <td>Armored</td>
+    <td>360</td>
+    <td>1</td>
+    <td>1.00</td>
+    <td>20</td>
+    <td>17</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Kaleidos Ray<br>カレイドイグニス</td>
+    <td>FireVoid</td>
+    <td>Steal A.ATK (100%)<br>Stun (60)<br>Float</td>
+    <td>Demihuman</td>
+    <td>490</td>
+    <td>6</td>
+    <td>2.67</td>
+    <td>28</td>
+    <td>19</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Void Mire<br>ヴォイドラグーン</td>
+    <td>EarthVoid</td>
+    <td>Steal P.DEF (100%)<br>Stun (60)<br>Float</td>
+    <td>Crustacean</td>
+    <td>450</td>
+    <td>5</td>
+    <td>3.17</td>
+    <td>30</td>
+    <td>24</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Blessed Drops<br>セイントバブル</td>
+    <td>WaterVoid</td>
+    <td>Steal A.DEF (100%)<br>Stun (60)<br>Float</td>
+    <td>Fiend</td>
+    <td>560</td>
+    <td>4</td>
+    <td>2.33</td>
+    <td>32</td>
+    <td>32</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Dark Fangs<br>ダークネスファング</td>
+    <td>WindVoid</td>
+    <td>Steal Focus (100%)<br>Stun (60)<br>Float</td>
+    <td>Winged</td>
+    <td>680</td>
+    <td>6</td>
+    <td>3.17</td>
+    <td>34</td>
+    <td>40</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Divine Saber<br>ディバインセイバー</td>
+    <td>Void</td>
+    <td>Paralysis (13%)<br>Float</td>
+    <td>Undead</td>
+    <td>1010</td>
+    <td>8</td>
+    <td>5.50</td>
+    <td>44</td>
+    <td>50</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Insubstantiality<br>インサブステンシャル</td>
+    <td>Void</td>
+    <td>SG Recovery (25%)<br>Float</td>
+    <td>-</td>
+    <td>1250</td>
+    <td>2</td>
+    <td>4.50</td>
+    <td>52</td>
+    <td>56</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>First Aid<br>ファーストエイド</td>
+    <td>Void</td>
+    <td>HP Recovery (100%)</td>
+    <td>-</td>
+    <td>180</td>
+    <td>-</td>
+    <td>2.50</td>
+    <td>26</td>
+    <td>default</td>
+    <td><br>heals HP to one ally<br></td>
+  </tr>
+  <tr>
+    <td>Elixir Vitae<br>ディスペルキュア</td>
+    <td>Void</td>
+    <td>HP Recovery (100%) <br>Cure Ailments (100%)</td>
+    <td>500</td>
+    <td>-</td>
+    <td>-</td>
+    <td>5.50</td>
+    <td>56</td>
+    <td>44</td>
+    <td>heals HP to and cures all status ailments for one ally</td>
+  </tr>
+</table></p> 
+</details>
+<details> 
+  <summary>Mystic Artes:</summary>
+   <p><table>
+  <tr>
+    <th>Arte Name</th>
+    <th>Elemental Attributes</th>
+    <th>Base Power</th>
+    <th>Max Hits</th>
+    <th>BG Cost</th>
+    <th>Level</th>
+    <th>Requirements</th>
+  </tr>
+  <tr>
+    <td>Binding Order<br>バインド・オーダー<br></td>
+    <td>Void</td>
+    <td>2340</td>
+    <td>2</td>
+    <td>3</td>
+    <td>event</td>
+    <td>obtained during the main storylinehold "L2" while connecting with an arte</td>
+  </tr>
+  <tr>
+    <td>Chaos Bloom<br>ケイオス・ブルーム</td>
+    <td>Void</td>
+    <td>4272</td>
+    <td>4</td>
+    <td>4</td>
+    <td>35</td>
+    <td>hold "L2" while connecting with an arte after an 8-arte chain</td>
+  </tr>
+  <tr>
+    <td>Indignation<br>インディグネイション</td>
+    <td>Void</td>
+    <td>7000</td>
+    <td>1</td>
+    <td>5</td>
+    <td>61</td>
+    <td>the "Lawless Vessel" must be defeated.<br>Hold "L2" during Soul Distortion is active</td>
+  </tr>
+</table></p> 
+</details>
+
+(Originally by [Samurai Gamers](https://samurai-gamers.com/tales-of-berseria/laphicet/),[Aselia](http://aselia.wikia.com/wiki/ToB_-_Laphicet:_Artes) )

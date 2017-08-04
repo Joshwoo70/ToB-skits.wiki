@@ -1,4 +1,3 @@
-Laphicet  
 ![Laphicet](https://i2.wp.com/samurai-gamers.com/wp-content/uploads/2016/12/Laphicet.png?w=528&ssl=1 "Laphicet Status image")
 
 > Age: 10  

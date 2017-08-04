@@ -35,6 +35,32 @@ His **Soul Break**, **Divide Pain** generates a magical field that reduces the
 ## Artes
 
 *Ohh boy... i still haven't done it JUUST yet...*  
-![Velvet Facepalm](http://i.imgur.com/SPn3y3j.jpg)
+| Bright Shade         	| Void  	| Stun (100)         	| Fiend      	| 250  	| 2 	| 1.43 	| 16 	| default 	| - 	|
+|----------------------	|-------	|--------------------	|------------	|------	|---	|------	|----	|---------	|---	|
+| シェイドブライト     	|       	|                    	|            	|      	|   	|      	|    	|         	|   	|
+| Shade Bright         	|       	|                    	|            	|      	|   	|      	|    	|         	|   	|
+| Geostigma            	| Wind  	| HP Drain (32)      	| Apodous    	| 310  	| 3 	| 1.43 	| 18 	| 13      	| - 	|
+| ジルクラッカー       	|       	|                    	|            	|      	|   	|      	|    	|         	|   	|
+| Gill Cracker         	|       	|                    	|            	|      	|   	|      	|    	|         	|   	|
+| Pyrogenic   Ring     	| Water 	| Steal P.ATK (100%) 	| Armored    	| 360  	| 1 	| 1    	| 20 	| 17      	| - 	|
+| ヒートレッド         	| Fire  	| Stun (45)          	|            	|      	|   	|      	|    	|         	|   	|
+| Heat Red             	|       	|                    	|            	|      	|   	|      	|    	|         	|   	|
+| Kaleidos   Ray       	| Fire  	| Steal A.ATK (100%) 	| Demihuman  	| 490  	| 6 	| 2.67 	| 28 	| 19      	| - 	|
+| カレイドイグニス     	| Void  	| Stun (60)          	|            	|      	|   	|      	|    	|         	|   	|
+| Kaleido Ignis        	|       	| Float              	|            	|      	|   	|      	|    	|         	|   	|
+| Void   Mire          	| Earth 	| Steal P.DEF (100%) 	| Crustacean 	| 450  	| 5 	| 3.17 	| 30 	| 24      	| - 	|
+| ヴォイドラグーン     	| Void  	| Stun (60)          	|            	|      	|   	|      	|    	|         	|   	|
+| Void Lagoon          	|       	| Float              	|            	|      	|   	|      	|    	|         	|   	|
+| Blessed   Drops      	| Water 	| Steal A.DEF (100%) 	| Fiend      	| 560  	| 4 	| 2.33 	| 32 	| 32      	| - 	|
+| セイントバブル       	| Void  	| Stun (60)          	|            	|      	|   	|      	|    	|         	|   	|
+| Saint Bubble         	|       	| Float              	|            	|      	|   	|      	|    	|         	|   	|
+| Dark   Fangs         	| Wind  	| Steal Focus (100%) 	| Winged     	| 680  	| 6 	| 3.17 	| 34 	| 40      	| - 	|
+| ダークネスファング   	| Void  	| Stun (60)          	|            	|      	|   	|      	|    	|         	|   	|
+| Darkness Fang        	|       	| Float              	|            	|      	|   	|      	|    	|         	|   	|
+| Divine   Saber       	| Void  	| Paralysis (13%)    	| Undead     	| 1010 	| 8 	| 5.5  	| 44 	| 50      	| - 	|
+| ディバインセイバー   	| Float 	|                    	|            	|      	|   	|      	|    	|         	|   	|
+| Insubstantiality     	| Void  	| SG Recovery (25%)  	| -          	| 1250 	| 2 	| 4.5  	| 52 	| 56      	| - 	|
+| インサブステンシャル 	| Float 	|                    	|            	|      	|   	|      	|    	|         	|   	|
+| Insubstantial        	|       	|                    	|            	|      	|   	|      	|    	|         	|   	|
 
 (Originally by [Samurai Gamers](https://samurai-gamers.com/tales-of-berseria/laphicet/) )
